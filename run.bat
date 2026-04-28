@@ -6,7 +6,7 @@ echo.
 
 cd /d "%~dp0"
 
-echo Starting Face Mesh...
+echo Starting Face Mesh...h
 echo Press Q or ESC in the video window to quit.
 echo.
 
